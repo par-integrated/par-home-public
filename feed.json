@@ -1,0 +1,1354 @@
+[
+ {
+  "date": "2026-12-19",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Winter golf build 2026 27",
+  "kind": "decision",
+  "summary": "2026-12-19 draft joining golf swing data to the Health OS plan; where the files are, what is gated, open conflicts."
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "swing-analyzer",
+  "bname": "Golf Swing Analyzer",
+  "title": "Winter golf build 2026 27",
+  "kind": "decision",
+  "summary": "2026-12-19 draft joining golf swing data to the Health OS plan; where the files are, what is gated, open conflicts."
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Sim garage venture",
+  "kind": "decision",
+  "summary": "Sim Garage (PAR golf venture) canonical folder, what was imported 2026-12-19, and where the staged website page lives"
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "golf-sim",
+  "bname": "Golf Simulator Business Plan",
+  "title": "Sim garage venture",
+  "kind": "decision",
+  "summary": "Sim Garage (PAR golf venture) canonical folder, what was imported 2026-12-19, and where the staged website page lives"
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "golf-sim",
+  "bname": "Golf Simulator Business Plan",
+  "title": "Sim Garage: golf performance club in a converted Jersey City garage",
+  "kind": "project",
+  "summary": "Concept-stage venture: two simulator bays, a strength zone and coaching space in Harsimus Cove. Founder idea from July 2025, revived 2026-12-18 with..."
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "golf-sim",
+  "bname": "Golf Simulator Business Plan",
+  "title": "Sim Garage reconciliation: 2025 founder notes versus v0.1 package",
+  "kind": "research",
+  "summary": "Seven conflicts resolved or flagged, including the Q1 2027 opening that no longer fits the diligence gate, buy-versus-lease, and TrackMan misread as..."
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "golf-sim",
+  "bname": "Golf Simulator Business Plan",
+  "title": "Sim Garage page for parintegrated.com (staged, not deployed)",
+  "kind": "asset",
+  "summary": "Public-safe venture page and Work card, built in the site's own design under its strict CSP. Committed locally on branch feat/sim-garage in..."
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "par",
+  "bname": "PAR Integrated",
+  "title": "PAR home site build started",
+  "kind": "shipped",
+  "summary": "New home for everything built: public tier and link-only private tier from one source."
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Birdlab sicko photo dumps",
+  "kind": "decision",
+  "summary": "2026-12-18 BirdLab direction from Noah: goofy equipment photos for golf sickos, modelled on @nickycgolf and @leftyzag; search existing golf research..."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "swing-analyzer",
+  "bname": "Golf Swing Analyzer",
+  "title": "Swing library",
+  "kind": "decision",
+  "summary": "Offline golf swing knowledge library (fault cards T01-T11 + G01-G16, SQLite/FTS5, JSON contract) at Golf\\\\Swing_Library; built 2026-12-18."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "REJECTED: two unrelated photos joined by a generated surface",
+  "kind": "decision",
+  "summary": "Four rounds of hand-made backgrounds and then Flux Fill blends were all rejected ('those are actually worse'). Do not rebuild joined-photo carousels;..."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Putting lab",
+  "kind": "decision",
+  "summary": "Putting Lab (2026-12-18) \u2014 Noah's putting stroke measured from phone video at Golf\\\\Putting_Lab; feeds the Putting page of the Golf Repository site..."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "minilux",
+  "bname": "Minilux",
+  "title": "Miniluxe opening playbook",
+  "kind": "decision",
+  "summary": "MiniLuxe studio opening playbook v2 (Abby's v1 rebuilt) lives in Documents\\\\MiniLuxe\\\\Opening-Playbook-v2; one content file builds PDFs, Word files..."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "BirdLab: plain photo dumps for golf sickos",
+  "kind": "decision",
+  "summary": "BirdLab is equipment plus goofy equipment photos, posted as plain photo dumps (references @nickycgolf, @leftyzag). Read PhotoAtlas and x_signal first."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "BirdLab website",
+  "kind": "asset",
+  "summary": "Open locally in a browser."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "BirdLab shot list",
+  "kind": "asset",
+  "summary": "The archive is strong on wedges, bench clutter, the bay and bags in odd places. It is thin on the things below. Each one is a frame the accounts you..."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "BirdLab photo library",
+  "kind": "asset",
+  "summary": "Open locally in a browser."
+ },
+ {
+  "date": "2026-12-09",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Bustout",
+  "kind": "project",
+  "summary": "Sources copied into this workspace on 2026-12-09 are the house contract and the Bustout desk contract. Use the canonical OS for live state and the..."
+ },
+ {
+  "date": "2026-12-03",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Live-work golf simulator and premium gym club, Jersey City",
+  "kind": "idea",
+  "summary": "Business idea for a premium golf simulator plus gym club in Harsimus Cove, Jersey City: buy rather than lease, about 80 percent existing commercial..."
+ },
+ {
+  "date": "2026-12-03",
+  "brand": "golf-sim",
+  "bname": "Golf Simulator Business Plan",
+  "title": "Live-work golf simulator and premium gym club, Jersey City",
+  "kind": "idea",
+  "summary": "Business idea for a premium golf simulator plus gym club in Harsimus Cove, Jersey City: buy rather than lease, about 80 percent existing commercial..."
+ },
+ {
+  "date": "2026-12-03",
+  "brand": "remi",
+  "bname": "Remi",
+  "title": "Live-work golf simulator and premium gym club, Jersey City",
+  "kind": "idea",
+  "summary": "Business idea for a premium golf simulator plus gym club in Harsimus Cove, Jersey City: buy rather than lease, about 80 percent existing commercial..."
+ },
+ {
+  "date": "2026-11-30",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Noah slide design prefs 2026 11 29",
+  "kind": "decision",
+  "summary": "Noah's eight design answers on Drought Kid slides (2026-11-29): he wants a range of treatments chosen per post, more colour with dark navy, dark red,..."
+ },
+ {
+  "date": "2026-11-30",
+  "brand": "swing-analyzer",
+  "bname": "Golf Swing Analyzer",
+  "title": "Noah slide design prefs 2026 11 29",
+  "kind": "decision",
+  "summary": "Noah's eight design answers on Drought Kid slides (2026-11-29): he wants a range of treatments chosen per post, more colour with dark navy, dark red,..."
+ },
+ {
+  "date": "2026-11-30",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Noah posting rules 2026 11 29",
+  "kind": "decision",
+  "summary": "Noah's standing answers of 2026-11-29 on posting, approvals, photos, betting data on Drought Kid content, and what is parked; taken one clickable..."
+ },
+ {
+  "date": "2026-11-30",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Bills games attended: photo-to-game matcher and private dashboard",
+  "kind": "project",
+  "summary": "Matches his own photos to the games he attended with overrides and play-clock moments; private dashboard for his answers. Rules from earlier wrong..."
+ },
+ {
+  "date": "2026-11-30",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Bills games attended log",
+  "kind": "decision",
+  "summary": "Where the photo-to-game match lives (2026-11-30): every Bills photo and video tied to the actual game, graded by evidence, with the play clock; the..."
+ },
+ {
+  "date": "2026-11-29",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "TDK exact-score Bills model and paper ledger",
+  "kind": "project",
+  "summary": "Bills exact-score model with a paper betting ledger shown as record and units never dollars; closing lines from ESPN's odds feed. Morning desk task..."
+ },
+ {
+  "date": "2026-11-28",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Tdk game model and live slides",
+  "kind": "decision",
+  "summary": "Where the Drought Kid game model, paper ledger, morning desk task and photo-first live slide examples live (built 2026-11-27), and what Noah asked..."
+ },
+ {
+  "date": "2026-11-27",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Tdk chart carousel rejected",
+  "kind": "decision",
+  "summary": "Noah rejected a chart-and-type TDK carousel as AI slop (2026-11-27); slides must use Silverpoint v4 and start from his photos, and the 'no photo'..."
+ },
+ {
+  "date": "2026-11-27",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "REJECTED: chart-and-type TDK carousel on a plain field",
+  "kind": "decision",
+  "summary": "Six-slide bye-week carousel with serif headlines and bars was called AI slop on 2026-11-27 and ignored the photo-first rule. A slide with no..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "REJECTED: Buffalo Don, Wise Guy and mob-cosplay identity",
+  "kind": "decision",
+  "summary": "Mob-flavoured character identity retired as the TDK mark; the live TDK identity wins. Retired handles @Buffalo_Guy_, @buffalo.guy and..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Creative brief: The Bustout",
+  "kind": "asset",
+  "summary": "Live music brand at Instagram @thebustouthq, X @Bustouthq and thebustout.com. The working design system remains a proposal, and its genre focus is..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Creative brief: Golf data + Bible",
+  "kind": "asset",
+  "summary": "Building. The graded golf model and Majors pool do not yet have a public name, handle or dedicated brand system. Do not silently merge this identity..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Creative brief: Golf data + Bible",
+  "kind": "asset",
+  "summary": "Building. The graded golf model and Majors pool do not yet have a public name, handle or dedicated brand system. Do not silently merge this identity..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Creative brief: Editorial products",
+  "kind": "asset",
+  "summary": "These are designed products rather than separate public social identities. They share the house editorial system but keep their own palette,..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Creative brief: Civilizational Alpha",
+  "kind": "asset",
+  "summary": "Building. Noah chose the name on 2026-11-02. Instagram @civilizationalalpha, X @CivAlpha and TikTok @civalpha were planned and uncreated in the..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Creative brief: Buffalo Guy / The Drought Kid",
+  "kind": "asset",
+  "summary": "- Buffalo Guy is the live X voice at @TheDroughtKid. - The Drought Kid is the live Instagram masthead at @thedroughtkid and the designed publication...."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Creative brief: BirdLab Golf / SnowBird Sports",
+  "kind": "asset",
+  "summary": "The registry lists @birdlabgolf on X and Instagram and snowbirdclubfitting.com. On November 22, 2026, Noah asked to combine the aspects he liked from..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Civilizational Alpha: world history and why it matters now",
+  "kind": "idea",
+  "summary": "History brand with a written creative brief and handles planned, but the history shelf in the library has never had an item filed and nothing has..."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "ADR 0011: Combine BirdLab's fitting, course and equipment ideas",
+  "kind": "decision",
+  "summary": "Status: accepted synthesis of Noah's feedback, November 22, 2026 (America/NewYork). The linked proof is a proposed application."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "ADR 0010: Begin every brand study with the archive and the work",
+  "kind": "decision",
+  "summary": "Status: accepted, 2026-11-22 (America/NewYork)."
+ },
+ {
+  "date": "2026-11-22",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "ADR 0003: Silverpoint and the magazine grid are the house structure",
+  "kind": "decision",
+  "summary": "Use Silverpoint for house behavior and the editorial grid for reading surfaces: catalogue type, mono facts, ruled ledgers, one brass call, balanced..."
+ },
+ {
+  "date": "2026-11-11",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Brand system: tdk",
+  "kind": "asset",
+  "summary": "Version 1.0.0, 2026-10-25. Status: draft for Noah. Registry ids buffalo-guy (X) and tdk (Instagram and the magazine), both under the business..."
+ },
+ {
+  "date": "2026-11-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Music catalog from Spotify archive",
+  "kind": "project",
+  "summary": "Website-ready listening catalog and editorial PDF with trails and tape sequences, delivered as zips for integration."
+ },
+ {
+  "date": "2026-10-31",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "PegBoard Radar",
+  "kind": "project",
+  "summary": "Project folder; no charter or readme yet."
+ },
+ {
+  "date": "2026-10-31",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Bustout artist research lab",
+  "kind": "research",
+  "summary": "Deep-listening research on artist connections, samples and anniversaries feeding daily music posts; 27 linked sources."
+ },
+ {
+  "date": "2026-10-29",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Brand system: the-bustout",
+  "kind": "asset",
+  "summary": "Version 1.0.0, 2026-10-25. Status: draft for Noah. Tokens are in brand.tokens.json beside this file. This page sits under docs/design/DESIGNSYSTEM.md..."
+ },
+ {
+  "date": "2026-10-29",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Brand system: golf-personal",
+  "kind": "asset",
+  "summary": "Version 1.0.0, 2026-10-25. Status: draft for Noah. Registry id golf-personal (SnowBird Sports), Instagram @birdlabgolf, site snowbirdclubfitting.com...."
+ },
+ {
+  "date": "2026-10-29",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Brand system: golf-personal",
+  "kind": "asset",
+  "summary": "Version 1.0.0, 2026-10-25. Status: draft for Noah. Registry id golf-personal (SnowBird Sports), Instagram @birdlabgolf, site snowbirdclubfitting.com...."
+ },
+ {
+  "date": "2026-10-20",
+  "brand": "sightline",
+  "bname": "Sightline",
+  "title": "Sightline: private studio for custom photo wall art and desk display",
+  "kind": "project",
+  "summary": "Private prototype of customisable art from personal photos including a raised unframed cityscape and a 24 to 36 inch desk display for life updates;..."
+ },
+ {
+  "date": "2026-10-20",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf Data desktop app offer with pricing and decisions",
+  "kind": "project",
+  "summary": "Launchable Golf Data app (batch and command launchers, license, pricing file) with open decisions listed; the public name and accounts for the..."
+ },
+ {
+  "date": "2026-10-16",
+  "brand": "remi",
+  "bname": "Remi",
+  "title": "PAR three-prospect validation slate",
+  "kind": "research",
+  "summary": "Report naming three prospects to validate PAR's service offers before selling. Pairs with the margin screen of premium-service and..."
+ },
+ {
+  "date": "2026-10-16",
+  "brand": "remi",
+  "bname": "Remi",
+  "title": "Operating direction 2026-10-16: margin screen of services",
+  "kind": "decision",
+  "summary": "Noah's directive to push a tailored operating direction to five chats, with a cost and margin screen on premium-service, maintenance and subscription..."
+ },
+ {
+  "date": "2026-10-10",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "The Bustout: music brand from Spotify history",
+  "kind": "project",
+  "summary": "Instagram live with a site; built from an audit of 147,982 listening records, 12 next-listen trails and three tape sequences. X and TikTok not..."
+ },
+ {
+  "date": "2026-10-03",
+  "brand": "avsr",
+  "bname": "AVSR",
+  "title": "Card Market: lending against collections",
+  "kind": "project",
+  "summary": "Institutional research book, data book, underwriting model with advance-rate grid and an AVSR-grade deck to support lending against trading cards and..."
+ },
+ {
+  "date": "2026-10-02",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Hq investment desk",
+  "kind": "decision",
+  "summary": "Where Investment HQ (the family-book PDF + FACE HQ tab) lives and what its publish/refresh contract is since the 2026-09-25 rebuild."
+ },
+ {
+  "date": "2026-09-25",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Investment HQ: family-book PDF and live desk",
+  "kind": "project",
+  "summary": "Daily-refreshed holdings desk with Monday, Wednesday and Friday PDFs; numbers from code, prose from one model pass. Slowing but healthy."
+ },
+ {
+  "date": "2026-09-24",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "TDK magazine issues (Issue 006 and the Bible)",
+  "kind": "project",
+  "summary": "Weekly issue PDFs and the TDK Bible exist through Issue 006 (2026-09-24); social packs superseded the issue cadence."
+ },
+ {
+  "date": "2026-09-24",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "TDK magazine issues (Issue 006 and the Bible)",
+  "kind": "project",
+  "summary": "Weekly issue PDFs and the TDK Bible exist through Issue 006 (2026-09-24); social packs superseded the issue cadence."
+ },
+ {
+  "date": "2026-09-07",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "The Drought Kid",
+  "kind": "project",
+  "summary": "Tag team: Cursor, Claude, and Grok Bot all work this folder. State lives in files \u2014 start at STATUS.md HANDOFF. Journalist / reporter tracking:..."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Rate Tape Pro: $29/mo B2B rates letter",
+  "kind": "project",
+  "summary": "Professional-only paid rates letter for brokers, agents and small lenders at $29 a month or $249 a year, highest revenue per user of the offers. Same..."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Rate Tape Monday PDF",
+  "kind": "project",
+  "summary": "Weekly rates letter, latest 2026-12-14; desk metrics silent but the product runs."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Majors Pool hosting: $99 per pool season, software only",
+  "kind": "idea",
+  "summary": "Host pools for commissioners without touching the money; build in Q4 and sell for the April major. Related dashboard repo already exists..."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Macro Conviction Monitor spec and fixed-vs-floating tools",
+  "kind": "project",
+  "summary": "Rates project with a Macro Conviction Monitor spec, fixed-rate promo pricing sheets and six versions of a fixed-vs-floating tool."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf cart acquisition screen (Northeast)",
+  "kind": "idea",
+  "summary": "Side quest PDF screening golf carts to buy in the Northeast; original files left in Dropbox."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "avsr",
+  "bname": "AVSR",
+  "title": "Golf cart acquisition screen (Northeast)",
+  "kind": "idea",
+  "summary": "Side quest PDF screening golf carts to buy in the Northeast; original files left in Dropbox."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Edge plus Rate Tape bundle at $299 a year",
+  "kind": "idea",
+  "summary": "Bundle of the two paid letters, deliberately held until both single offers have paying customers."
+ },
+ {
+  "date": "2026-09-01",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "AM Edge paid tiers: Founding $199, Full $12/$99, Lite free",
+  "kind": "project",
+  "summary": "Plan to sell the existing morning edition through Beehiiv: capped founding tier, full tier and a free truncated funnel. Blocked on the LLC bank and..."
+ },
+ {
+  "date": "2026-08-31",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "golf-cart",
+  "kind": "project",
+  "summary": "Side quest under OS / Golf. Source files from Dropbox; see DROPBOX.md."
+ },
+ {
+  "date": "2026-08-28",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Buffalo Guy 30-day launch and 12-post grid",
+  "kind": "project",
+  "summary": "X voice account with a brand lock and a 12-post launch zip; 7 posts out in 14 days with 16 impressions and 0 engagements. Split from the TDK masthead..."
+ },
+ {
+  "date": "2026-08-15",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "ON RECORD GOLF: golf history record book",
+  "kind": "project",
+  "summary": "Public golf-history brand: 25-chapter Volume 0 book v0.5 (281 of 281 claims PASS), The Bracket pilot, founder lane. Silent since August; next steps..."
+ },
+ {
+  "date": "2026-08-15",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf onrecord lane",
+  "kind": "decision",
+  "summary": "ON RECORD GOLF \u2014 public golf-history viral brand lane, canonical home Golf\\\\OnRecord, landed 2026-08-15, Phase 0 audit done awaiting Noah's approval"
+ },
+ {
+  "date": "2026-08-08",
+  "brand": "voice-library",
+  "bname": "Voice Library",
+  "title": "NoahGPT: a model that answers like Noah",
+  "kind": "idea",
+  "summary": "Product signal from the extrapolated-ideas pass: friends expect a 'NoahGPT' persona. Voice pack and personas exist in OS data/voice/export, but no..."
+ },
+ {
+  "date": "2026-07-18",
+  "brand": "avsr",
+  "bname": "AVSR",
+  "title": "AVSR: business acquisition research",
+  "kind": "project",
+  "summary": "Acquisition research with a market report set and an AVSR deck design system that Card Market reuses; last reports July 2026."
+ },
+ {
+  "date": "2026-07-01",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf Weekly Intel and X TAPE",
+  "kind": "project",
+  "summary": "Private betting and preview newsletter (Issue 010 on 2026-12-16) plus an X TAPE desk with no brain intake; silent since early December."
+ },
+ {
+  "date": "2026-06-18",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf pool old features backlog",
+  "kind": "decision",
+  "summary": "Golf Pool dashboard \u2014 old features removed from git history to rebuild over time"
+ },
+ {
+  "date": "2026-06-18",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf pool canonical theme",
+  "kind": "decision",
+  "summary": "Golf Pool dashboard \u2014 index.html (light theme) is canonical; augusta-noir is deprecated"
+ },
+ {
+  "date": "2026-06-17",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf pool compound learning",
+  "kind": "decision",
+  "summary": "For the 2026 Golf Pool / Betting project, treat every event as a learning opportunity. Persist player insights, bet outcomes, model edges, and..."
+ },
+ {
+  "date": "2026-06-17",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf pool always link dashboard",
+  "kind": "decision",
+  "summary": "For the 2026 Golf Pool project, always include the dashboard URL (http://localhost:5050) at the end of every response that touches the model, picks,..."
+ },
+ {
+  "date": "2026-05-07",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Stand bag, tan and leather",
+  "kind": "photo",
+  "summary": "Tweed-and-leather stand bag leaning on the hardwood. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2026-05-07",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Driver shafts laid out on the rug",
+  "kind": "photo",
+  "summary": "A row of tipped driver shafts and heads lined up for a build comparison. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces,..."
+ },
+ {
+  "date": "2026-05-06",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Wrapped shafts, bench pile",
+  "kind": "photo",
+  "summary": "Plastic-wrapped shafts in blue, red and black stacked on wood. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name..."
+ },
+ {
+  "date": "2026-05-01",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "NOAH9 Bible, Yardages model and pocket card",
+  "kind": "project",
+  "summary": "Private swing bible, launch-monitor yardage model and pocket card; treated as a private laboratory layer not for public use without format approval."
+ },
+ {
+  "date": "2026-05-01",
+  "brand": "swing-analyzer",
+  "bname": "Golf Swing Analyzer",
+  "title": "NOAH9 Bible, Yardages model and pocket card",
+  "kind": "project",
+  "summary": "Private swing bible, launch-monitor yardage model and pocket card; treated as a private laboratory layer not for public use without format approval."
+ },
+ {
+  "date": "2026-04-23",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Lisbon rooftops and love locks",
+  "kind": "photo",
+  "summary": "Terracotta Lisbon roofs behind a railing of padlocks. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-23",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Chapel of Bones, Evora",
+  "kind": "photo",
+  "summary": "Wall of skulls and bones beside a glass pillar in the Capela dos Ossos. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-22",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Old town alley, Evora",
+  "kind": "photo",
+  "summary": "Whitewashed lane in Evora's historic centre. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-20",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Miyazaki shaft close-up",
+  "kind": "photo",
+  "summary": "Orange Miyazaki label on a shaft running across a grey rug. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2026-04-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Wisteria terrace, Sintra",
+  "kind": "photo",
+  "summary": "Wisteria hanging over a tiled terrace wall. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Pena Palace gate, Sintra",
+  "kind": "photo",
+  "summary": "Studded diamond-pattern gateway of Pena Palace. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Pena Palace from above, Sintra",
+  "kind": "photo",
+  "summary": "The yellow and red palace on its ridge seen from the walls. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Cascais castle-house, Portugal",
+  "kind": "photo",
+  "summary": "Turreted museum house on the Cascais seafront at golden hour. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Arcaded terrace, Sintra",
+  "kind": "photo",
+  "summary": "Carved Manueline arches framing the wooded Sintra hills. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2026-04-15",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Wedge pair on the bench",
+  "kind": "photo",
+  "summary": "Two worn wedges held up in front of a notebook and tools. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2026-04-11",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Vokey wedge on a car seat",
+  "kind": "photo",
+  "summary": "Raw wedge heads on a leather seat, grooves lit by window light. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name..."
+ },
+ {
+  "date": "2026-04-11",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Iron fistful",
+  "kind": "photo",
+  "summary": "A handful of cavity-back irons held up against a bare wall. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2026-04-03",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "PegBoard Stocks rotation radar",
+  "kind": "project",
+  "summary": "Sentiment and rotation pipeline last touched April 2026; Radar is the live desk instead."
+ },
+ {
+  "date": "2026-02-14",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Miura blade in the den",
+  "kind": "photo",
+  "summary": "Miura CB-302 held up against a hardwood floor and a wall of clubs. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name..."
+ },
+ {
+  "date": "2026-02-14",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Iron rack in the sim bay",
+  "kind": "photo",
+  "summary": "Every iron racked in a steel stand beside the launch monitor and tripod. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces,..."
+ },
+ {
+  "date": "2026-02-01",
+  "brand": "remi",
+  "bname": "Remi",
+  "title": "RateBrella, Remi and Life App (dead business projects)",
+  "kind": "project",
+  "summary": "Older Documents\\Business projects with no sessions since Feb to Apr 2026; only Rates Tape v2 is still live."
+ },
+ {
+  "date": "2025-09-06",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Headcovers and irons on the bench",
+  "kind": "photo",
+  "summary": "Stacked irons beside a pile of golf headcovers on a worn bench. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name..."
+ },
+ {
+  "date": "2025-08-31",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Shafts in a shopping cart",
+  "kind": "photo",
+  "summary": "A cart of long tubes loaded straight out of a hatchback in a parking lot. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces,..."
+ },
+ {
+  "date": "2025-08-30",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Iron heads on the butcher block",
+  "kind": "photo",
+  "summary": "Seven iron heads laid out on a scarred butcher block for inspection. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no..."
+ },
+ {
+  "date": "2025-05-31",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Hybrid face in hand",
+  "kind": "photo",
+  "summary": "Hybrid face with a fresh scoring-line pattern held over the mat. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name..."
+ },
+ {
+  "date": "2025-04-26",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Purple shafts in a row",
+  "kind": "photo",
+  "summary": "Six purple shafts laid out on dark carpet. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2025-04-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "PGA Tour course records on a bar TV",
+  "kind": "photo",
+  "summary": "Broadcast graphic of course records on a brick-wall TV, the golf sicko's wallpaper. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat;..."
+ },
+ {
+  "date": "2025-03-21",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Ferrules and green bottles",
+  "kind": "photo",
+  "summary": "A palm full of ferrules over a bench with shafts and Heinekens. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name..."
+ },
+ {
+  "date": "2025-03-21",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Driver head on the workbench",
+  "kind": "photo",
+  "summary": "Black driver head held up over a cluttered bench of tape, cutters and notebooks. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no..."
+ },
+ {
+  "date": "2025-03-11",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Elyte driver in the sim bay",
+  "kind": "photo",
+  "summary": "Cavity-back driver head held up against the hitting-bay screen and ball pile. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no..."
+ },
+ {
+  "date": "2025-03-09",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Putter POV over the ball",
+  "kind": "photo",
+  "summary": "First-person shot of a putter head over a ball on dry turf. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2025-02-11",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Mallet putter on grass",
+  "kind": "photo",
+  "summary": "Overhead of a mallet putter head over a ball on a bright green mat. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no..."
+ },
+ {
+  "date": "2025-02-11",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Mallet putter and a ball",
+  "kind": "photo",
+  "summary": "Overhead putter face with a ball on the artificial turf. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2025-01-28",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Pink and cream sunday bags on the rack",
+  "kind": "photo",
+  "summary": "Two vintage-style carry bags hanging on a shop rail. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2025-01-19",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Snowy end zone, playoff Sunday",
+  "kind": "photo",
+  "summary": "Fans bundled up in the stands over a white-lined snow field. Orchard Park game-day frame from the stands; crowd seen only from behind or at distance."
+ },
+ {
+  "date": "2025-01-19",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Highmark Stadium sign in the snow, Jan 2025",
+  "kind": "photo",
+  "summary": "The glowing stadium sign over a snowy crowd on playoff night. Orchard Park game-day frame from the stands; crowd seen only from behind or at distance."
+ },
+ {
+  "date": "2024-12-01",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Snow on the field, Dec 2024",
+  "kind": "photo",
+  "summary": "Fan-view of a snowed-in field with the end zone lit up. Orchard Park game-day frame from the stands; crowd seen only from behind or at distance."
+ },
+ {
+  "date": "2024-12-01",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Snow game, Highmark Stadium, Dec 2024",
+  "kind": "photo",
+  "summary": "Snow falling under the floodlights, number 17 jerseys in the foreground. Orchard Park game-day frame from the stands; crowd seen only from behind or..."
+ },
+ {
+  "date": "2024-09-08",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Highmark Stadium, cloudless-ish Sunday",
+  "kind": "photo",
+  "summary": "Vertical sky-and-stadium frame with blue skies and fans in jerseys. Orchard Park game-day frame from the stands; crowd seen only from behind or at..."
+ },
+ {
+  "date": "2024-09-08",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Blue sky and a full bowl, Sept 2024",
+  "kind": "photo",
+  "summary": "Cumulus over a packed lower bowl, goalpost view from the field wall. Orchard Park game-day frame from the stands; crowd seen only from behind or at..."
+ },
+ {
+  "date": "2024-03-06",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Iron set laid out on the mat",
+  "kind": "photo",
+  "summary": "Full iron set fanned across green turf, soles up. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2024-02-19",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Grips down on the mat",
+  "kind": "photo",
+  "summary": "A row of black grips sitting on green turf. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2024-01-11",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Two irons in hand over turf",
+  "kind": "photo",
+  "summary": "Forged blades held up under hitting-bay lighting. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2024-01-06",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Gravity putter shaft on carpet",
+  "kind": "photo",
+  "summary": "Gripped putter laid on grey carpet, head at the far end. BirdLab golf-sicko dump frame: odd gear on a bench, rack or mat; no faces, no name tags."
+ },
+ {
+  "date": "2023-11-18",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, red haze",
+  "kind": "photo",
+  "summary": "Red stage lights through arena haze. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-11-18",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, ceiling and stage",
+  "kind": "photo",
+  "summary": "Warm ceiling wash with the stage light cluster below. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-11-18",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, Nov 2023, stage wash",
+  "kind": "photo",
+  "summary": "Purple-and-teal lit stage from the 200 level. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-10-01",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Sun over Highmark Stadium, Oct 2023",
+  "kind": "photo",
+  "summary": "Sunburst over the upper deck and a sea of blue on a clear Sunday. Orchard Park game-day frame from the stands; crowd seen only from behind or at..."
+ },
+ {
+  "date": "2023-01-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, magenta",
+  "kind": "photo",
+  "summary": "Magenta and pink wash over a packed floor. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-01-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, New Year's Eve, teal",
+  "kind": "photo",
+  "summary": "Stage haze in teal from the New Year's Eve show at the Garden. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-01-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, New Year's Eve, red and yellow",
+  "kind": "photo",
+  "summary": "Yellow beams and a red ceiling above the stage at midnight. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-01-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, NYE, wide from the rail",
+  "kind": "photo",
+  "summary": "Wide upper-bowl frame of the stage and crowd after midnight. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2023-01-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Beams across MSG",
+  "kind": "photo",
+  "summary": "Green and blue shafts of light cutting through arena haze. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2022-10-07",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Old Town square, Edinburgh",
+  "kind": "photo",
+  "summary": "Cobbled Edinburgh square with sandstone tenements and a church. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2022-10-07",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "High Street at dusk, Edinburgh",
+  "kind": "photo",
+  "summary": "Cobbled Royal Mile with the clock tower lit red at dusk. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2022-09-30",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Gallery of Modern Art, Glasgow",
+  "kind": "photo",
+  "summary": "The neoclassical portico of GoMA on Royal Exchange Square. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2022-09-19",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Night game, Highmark Stadium",
+  "kind": "photo",
+  "summary": "Floodlights over the field with the crowd in blue and red. Orchard Park game-day frame from the stands; crowd seen only from behind or at distance."
+ },
+ {
+  "date": "2022-09-19",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Highmark Stadium at dusk, Sept 2022",
+  "kind": "photo",
+  "summary": "Roaring crowd and arms raised as the lights come on over the field. Orchard Park game-day frame from the stands; crowd seen only from behind or at..."
+ },
+ {
+  "date": "2022-09-19",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "End zone at sunset, Highmark Stadium",
+  "kind": "photo",
+  "summary": "Peach and violet sky over the end zone with BILLS painted on the turf. Orchard Park game-day frame from the stands; crowd seen only from behind or at..."
+ },
+ {
+  "date": "2021-11-13",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, stage rig through the ceiling",
+  "kind": "photo",
+  "summary": "Light rig and stage glow under the dome ceiling at Madison Square Garden. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2021-11-13",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, red wash",
+  "kind": "photo",
+  "summary": "Red-lit ceiling and crowd, stage far below. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2021-11-13",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, red ring",
+  "kind": "photo",
+  "summary": "Concentric red light rings under the Garden ceiling. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2021-11-13",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, golden ceiling",
+  "kind": "photo",
+  "summary": "Gold fixtures overhead and stage haze from the upper bowl. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2021-11-13",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, blue wash",
+  "kind": "photo",
+  "summary": "Blue LED ring over the stage and crowd silhouettes. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2021-11-13",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "MSG, Nov 2021, wide",
+  "kind": "photo",
+  "summary": "Sweeping beams from the stage fanning across the whole arena bowl. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2016-07-14",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Westminster from across the Thames",
+  "kind": "photo",
+  "summary": "Parliament silhouetted on the river under a heavy sky. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-14",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "London Eye and the Thames",
+  "kind": "photo",
+  "summary": "The London Eye across the river under a dramatic sky. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-14",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Big Ben and Houses of Parliament",
+  "kind": "photo",
+  "summary": "Elizabeth Tower and Parliament against fast clouds. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-10",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Roxy, Prague, the drop",
+  "kind": "photo",
+  "summary": "Crowd from above with the lights rising behind the booth. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2016-07-10",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Roxy, Prague, 2am",
+  "kind": "photo",
+  "summary": "DJ booth and a red-lit crowd at Roxy in Prague. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2016-07-10",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Club floor, Prague",
+  "kind": "photo",
+  "summary": "Gold-lit club floor under rig lights. Night-venue frame with strong stage colour; crowd shown as silhouettes only."
+ },
+ {
+  "date": "2016-07-09",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "St Vitus Cathedral, Prague",
+  "kind": "photo",
+  "summary": "The Gothic west front of St Vitus Cathedral inside Prague Castle. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-09",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Prague rooftops from the castle hill",
+  "kind": "photo",
+  "summary": "Terracotta rooftops and church domes under big clouds. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-09",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Prague from Petrin Tower",
+  "kind": "photo",
+  "summary": "Red-roofed Prague rolling out to the Vltava from the lookout tower. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-07",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Liberty Bridge, Budapest",
+  "kind": "photo",
+  "summary": "Green Szabadsag Bridge over the Danube. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-07",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Hungarian Parliament, Budapest",
+  "kind": "photo",
+  "summary": "Parliament across the Danube in late light. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-05",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Plitvice Lakes boardwalk",
+  "kind": "photo",
+  "summary": "Turquoise terraces and a timber boardwalk from the cliff edge. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-03",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Franjo Tudjman Bridge, Dubrovnik",
+  "kind": "photo",
+  "summary": "Cable-stayed bridge across the Rijeka Dubrovacka inlet. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-07-03",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Dubrovnik and Lokrum at sunset",
+  "kind": "photo",
+  "summary": "Old town roofs glowing orange with Lokrum island offshore. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-06-26",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Frasassi Caves, Marche",
+  "kind": "photo",
+  "summary": "Floodlit stalactites in the great cavern of the Frasassi Caves. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-06-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Venice canal and campanile",
+  "kind": "photo",
+  "summary": "A narrow Venetian canal with a leaning bell tower at the end. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-06-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Grand Canal, Venice",
+  "kind": "photo",
+  "summary": "Wide Grand Canal under a hard blue sky with palazzi on both banks. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-06-18",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Bridge of Sighs, Venice",
+  "kind": "photo",
+  "summary": "The Bridge of Sighs arching between the Doge's Palace and the prison. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2016-06-11",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Florence from Piazzale Michelangelo",
+  "kind": "photo",
+  "summary": "The Duomo and Palazzo Vecchio over the Arno rooftops. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2014-12-14",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Ralph Wilson Stadium, sideline wide, Dec 2014",
+  "kind": "photo",
+  "summary": "Full-width stadium frame with the packed lower bowl and floodlights. Orchard Park game-day frame from the stands; crowd seen only from behind or at..."
+ },
+ {
+  "date": "2014-12-14",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Ralph Wilson Stadium vs Packers, Dec 2014",
+  "kind": "photo",
+  "summary": "Packers and Bills lined up at the goal line under low grey sky with the scoreboard in view. Orchard Park game-day frame from the stands; crowd seen..."
+ },
+ {
+  "date": "2012-11-15",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Ralph Wilson Stadium, military salute, Nov 2012",
+  "kind": "photo",
+  "summary": "Fans card-stunt 'MILITARY' across the stands over a flag-covered field on a Thursday night. Orchard Park game-day frame from the stands; crowd seen..."
+ },
+ {
+  "date": "2012-06-10",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Roman Forum, Rome",
+  "kind": "photo",
+  "summary": "Temple of Vesta columns and Forum ruins under a blue summer sky. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2012-06-10",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Colosseum interior, Rome",
+  "kind": "photo",
+  "summary": "Looking across the Colosseum arena floor to the tiered arcades. Historic place from his own trips, shot clean of people."
+ },
+ {
+  "date": "2012-06-10",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Circus Maximus, Rome",
+  "kind": "photo",
+  "summary": "The long empty track of Circus Maximus with the Palatine pines above. Historic place from his own trips, shot clean of people."
+ }
+]
