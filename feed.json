@@ -123,6 +123,14 @@
   "date": "2026-12-18",
   "brand": "birdlab",
   "bname": "BirdLab Golf",
+  "title": "BirdLab strategy",
+  "kind": "asset",
+  "summary": "Written after the owner rejected the joined-photo carousels and pointed at three Instagram accounts as the reference. Covers BirdLab Golf and Fade or..."
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
   "title": "BirdLab shot list",
   "kind": "asset",
   "summary": "The archive is strong on wedges, bench clutter, the bay and bags in odd places. It is thin on the things below. Each one is a frame the accounts you..."
@@ -134,6 +142,22 @@
   "title": "BirdLab photo library",
   "kind": "asset",
   "summary": "Open locally in a browser."
+ },
+ {
+  "date": "2026-12-09",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Golf brands split",
+  "kind": "decision",
+  "summary": "2026-12-09: BirdLab = golf equipment plus his interesting photos; Fade or Snap = its own golf photography and NJ/NY writing brand, not tied to him..."
+ },
+ {
+  "date": "2026-12-09",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Fade or Snap: worldwide course ratings page, studio and Substack",
+  "kind": "project",
+  "summary": "Creative golf-photography page: yardage-book style course posts with a rating, optional played-it lines from the real round log, 46 posts built,..."
  },
  {
   "date": "2026-12-09",
@@ -249,6 +273,14 @@
  },
  {
   "date": "2026-11-22",
+  "brand": "noah-builds",
+  "bname": "noah.builds",
+  "title": "Creative brief: noah.builds",
+  "kind": "asset",
+  "summary": "Parked. Instagram/TikTok/YouTube ownership is unconfirmed, and the public Instagram handle appears to be a carpentry account. Noah chose to keep his..."
+ },
+ {
+  "date": "2026-11-22",
   "brand": "bustout",
   "bname": "The Bustout",
   "title": "Creative brief: The Bustout",
@@ -342,6 +374,14 @@
   "title": "Brand system: tdk",
   "kind": "asset",
   "summary": "Version 1.0.0, 2026-10-25. Status: draft for Noah. Registry ids buffalo-guy (X) and tdk (Instagram and the magazine), both under the business..."
+ },
+ {
+  "date": "2026-11-11",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Brand system: chartwire",
+  "kind": "asset",
+  "summary": "Version 1.0.0, 2026-10-25. Status: draft for Noah. Registry id chartwire (business chartwire), a public spin-off of AM/PM Edge: dated, graded market..."
  },
  {
   "date": "2026-11-01",
@@ -574,6 +614,22 @@
   "title": "Golf onrecord lane",
   "kind": "decision",
   "summary": "ON RECORD GOLF \u2014 public golf-history viral brand lane, canonical home Golf\\\\OnRecord, landed 2026-08-15, Phase 0 audit done awaiting Noah's approval"
+ },
+ {
+  "date": "2026-08-15",
+  "brand": "birdlab",
+  "bname": "BirdLab Golf",
+  "title": "Golf media lane: Azalea & Gorse, The Green Ledger, The Routing",
+  "kind": "decision",
+  "summary": "August 2026 naming round for a romantic-front, data-spine golf media brand; Azalea & Gorse was recommended and the other two survive as sections...."
+ },
+ {
+  "date": "2026-08-15",
+  "brand": "golf",
+  "bname": "Golf Data and Majors Pool",
+  "title": "Golf media lane: Azalea & Gorse, The Green Ledger, The Routing",
+  "kind": "decision",
+  "summary": "August 2026 naming round for a romantic-front, data-spine golf media brand; Azalea & Gorse was recommended and the other two survive as sections...."
  },
  {
   "date": "2026-08-08",
