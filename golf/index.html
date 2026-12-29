@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golf Home Base</title>
+<meta name="claude:search" content="A single home page for a golfer's projects: two photo-led golf brands with their content calendars, a swing library with the ten positions of the swing and 27 fault cards, ranked golf courses, branding, a searchable photo gallery, play yardages, and golf intelligence and putting studies. Editorial ivory design with scroll reveals, live counts and filterable grids. Also known as a golf dashboard or golf portfolio site.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&family=Barlow+Condensed:wght@600&family=Source+Sans+3:wght@400&family=JetBrains+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<header id="bar">
+  <a class="mark" href="#home">Golf<i>home base</i></a>
+  <nav id="nav" aria-label="Sections"></nav>
+  <a href="../">PAR Integrated</a>
+  <span id="sync" class="sync" aria-live="polite"></span>
+</header>
+<main id="view" tabindex="-1"><p class="loading">Loading</p></main>
+<footer id="foot"></footer>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo">
+  <button class="lbx" data-act="lb-close" aria-label="Close">Close</button>
+  <button class="lbn lbp" data-act="lb-prev" aria-label="Previous">&lsaquo;</button>
+  <button class="lbn lbf" data-act="lb-next" aria-label="Next">&rsaquo;</button>
+  <div class="lbbox"><div id="lbimg"></div><div id="lbmeta"></div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Preview. Remove the Disallow when the owner approves launch.

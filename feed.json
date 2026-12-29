@@ -1,0 +1,124 @@
+[
+ {
+  "date": "2026-12-27",
+  "brand": "par",
+  "bname": "PAR Integrated",
+  "title": "Hours measured properly",
+  "kind": "shipped",
+  "summary": "Own hours and agent hours are now separate clocks, counted from the logs. The old single figure double counted and has been retired.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-27",
+  "brand": "par",
+  "bname": "PAR Integrated",
+  "title": "Every package written up: what is inside, who it suits, how ready it is",
+  "kind": "shipped",
+  "summary": "Each one is checked against the same eight questions.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-27",
+  "brand": "swing-analyzer",
+  "bname": "Golf Swing Analyzer",
+  "title": "A swing finding withdrawn",
+  "kind": "decision",
+  "summary": "Hand-picked frames did not support an earlier tempo claim, so it came down.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-26",
+  "brand": "par",
+  "bname": "PAR Integrated",
+  "title": "Small interface details, decided once",
+  "kind": "shipped",
+  "summary": "Button status, undo, thumb-sized targets and one type scale are now one written standard.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-25",
+  "brand": "civ-alpha",
+  "bname": "Civilizational Alpha",
+  "title": "Daily radar and first stories",
+  "kind": "shipped",
+  "summary": "The launch run started on December 25.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-24",
+  "brand": "tdk",
+  "bname": "The Drought Kid",
+  "title": "Weekly series take shape",
+  "kind": "shipped",
+  "summary": "Four repeating formats, one subject to a slide.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-21",
+  "brand": "editorial",
+  "bname": "Edge Desks",
+  "title": "Editions refuse to send without a fresh check",
+  "kind": "shipped",
+  "summary": "A briefing now needs three current passes before it can go out.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "opening-playbook",
+  "bname": "Studio Opening Playbook",
+  "title": "Opening playbook rebuilt from one file",
+  "kind": "shipped",
+  "summary": "Manual, summary and tracker now change together. A name-free sample exists.",
+  "feature": true
+ },
+ {
+  "date": "2026-12-19",
+  "brand": "par",
+  "bname": "PAR Integrated",
+  "title": "PAR home site build started",
+  "kind": "shipped",
+  "summary": "New home for everything built: public tier and link-only private tier from one source.",
+  "feature": false
+ },
+ {
+  "date": "2026-12-18",
+  "brand": "golf-sim",
+  "bname": "Simulator Venue Plan",
+  "title": "Simulator venue concept revived",
+  "kind": "research",
+  "summary": "Ten-year model, operating plan and a silent film. Concept only.",
+  "feature": true
+ },
+ {
+  "date": "2026-11-01",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "The catalog",
+  "kind": "project",
+  "summary": "A listening catalog and an editorial edition, with the trails and tape sequences."
+ },
+ {
+  "date": "2026-10-31",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "Artist research",
+  "kind": "research",
+  "summary": "Connections between artists, samples and anniversaries, from 27 linked sources."
+ },
+ {
+  "date": "2026-10-20",
+  "brand": "sightline",
+  "bname": "Sightline",
+  "title": "Wall drawings from personal photographs",
+  "kind": "project",
+  "summary": "A cityscape drawn from the owner of the wall's own pictures, with a narrow desk display to match."
+ },
+ {
+  "date": "2026-10-10",
+  "brand": "bustout",
+  "bname": "The Bustout",
+  "title": "A music brand built from a listening history",
+  "kind": "project",
+  "summary": "An audit of 147,982 listening records, 12 trails for what to play next and three tape sequences."
+ }
+]
